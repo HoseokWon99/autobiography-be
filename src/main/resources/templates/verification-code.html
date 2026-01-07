@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="x-apple-disable-message-reformatting">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="${brandName} + ' – Your Verification Code'">Your Verification Code</title>
+    <style>
+        body, table, td, a { -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+        table, td { mso-table-lspace:0; mso-table-rspace:0; }
+        img { border:0; height:auto; line-height:100%; outline:none; text-decoration:none; }
+        body { margin:0; padding:0; background-color:#f3f5f9; font-family:'Inter', Arial, sans-serif; color:#394150; }
+        .container { width:100%; max-width:600px; background:#ffffff; border-radius:12px; box-shadow:0 3px 8px rgba(0,0,0,.05); padding:32px; margin:40px auto; }
+        h1 { font-size:22px; color:#121826; margin-bottom:12px; }
+        p { font-size:15px; line-height:1.6; margin-bottom:20px; }
+        .code-box { font-size:32px; font-weight:700; letter-spacing:4px; color:#2563eb; background:#f1f5ff; border:2px solid #dce6ff; border-radius:10px; text-align:center; padding:16px 0; margin:20px 0; }
+        .footer { font-size:12px; color:#7b8497; text-align:center; margin-top:24px; }
+        @media (prefers-color-scheme: dark) {
+            body { background-color:#0b0c10; color:#e6e7eb; }
+            .container { background-color:#141821; color:#e6e7eb; }
+            .code-box { background-color:#1d2333; border-color:#2e3650; color:#8bb4ff; }
+        }
+    </style>
+</head>
+<body th:inline="text">
+<!-- Optional preheader (hidden in most clients) -->
+<div style="display:none!important; visibility:hidden; opacity:0; color:transparent; height:0; width:0; overflow:hidden; mso-hide:all;">
+</div>
+
+<div class="container">
+    <!-- Use external logo URL OR an embedded CID image (see Java example below) -->
+    <h1 style="text-align:center;">인증코드</h1>
+    <div class="code-box">[[${code}]]</div>
+</div>
+</body>
+</html>
